@@ -1,0 +1,10 @@
+{
+  "name": "Drum2MIDI",
+  "description": "AI-assisted drum sound detection and MIDI transcription tool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "Audio Analysis",
+    "MIDI Export",
+    "Transient Detection"
+  ]
+}
